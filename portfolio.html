@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siva Saravanan N - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">Siva Saravanan N</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 transition duration-300">About</a>
+                <a href="#skills" class="text-gray-600 hover:text-indigo-600 transition duration-300">Skills</a>
+                <a href="#achievements" class="text-gray-600 hover:text-indigo-600 transition duration-300">Achievements</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600 transition duration-300">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden flex items-center">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-indigo-600">About</a>
+            <a href="#skills" class="block py-2 text-gray-600 hover:text-indigo-600">Skills</a>
+            <a href="#achievements" class="block py-2 text-gray-600 hover:text-indigo-600">Achievements</a>
+            <a href="#contact" class="block py-2 text-gray-600 hover:text-indigo-600">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section id="home" class="text-center py-20">
+            <div class="w-32 h-32 rounded-full mx-auto mb-6 bg-indigo-500 flex items-center justify-center">
+                 <span class="text-white text-5xl font-bold">SS</span>
+            </div>
+            <h1 class="text-5xl font-bold text-gray-900 mb-4">Siva Saravanan N</h1>
+            <p class="text-xl text-indigo-600 font-semibold mb-8">SEO & Digital Marketing Enthusiast</p>
+            <a href="#contact" class="bg-indigo-600 text-white font-bold py-3 px-8 rounded-full hover:bg-indigo-700 transition duration-300">Get In Touch</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white rounded-2xl shadow-lg p-10 mb-20">
+            <h2 class="text-4xl font-bold text-center mb-12">About Me</h2>
+            <div class="max-w-3xl mx-auto text-center text-lg text-gray-600 leading-relaxed">
+                <p>
+                    I am a detail-oriented and creative B.Com (Professional Accounting) graduate with a
+                    strong passion for SEO and Digital Marketing. I'm eager to launch my career and apply my analytical and communication skills to help businesses grow their online presence. I am passionate about content strategy, search engine optimization, and staying up-to-date with the latest digital trends.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12">My Skills</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- SEO Skills -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 transform hover:-translate-y-2 transition duration-300">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 mb-6">
+                        <i data-lucide="search" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">SEO Basics</h3>
+                    <ul class="text-gray-600 space-y-2 list-disc list-inside">
+                        <li>On-page SEO</li>
+                        <li>Keyword Research</li>
+                        <li>Google Search Console</li>
+                    </ul>
+                </div>
+                <!-- Digital Marketing Skills -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 transform hover:-translate-y-2 transition duration-300">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 mb-6">
+                        <i data-lucide="megaphone" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Digital Marketing</h3>
+                    <ul class="text-gray-600 space-y-2 list-disc list-inside">
+                        <li>Social Media Marketing</li>
+                        <li>Basic Ad Campaign Creation</li>
+                        <li>Branding</li>
+                    </ul>
+                </div>
+                <!-- Other Skills -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 transform hover:-translate-y-2 transition duration-300">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 mb-6">
+                        <i data-lucide="pencil-ruler" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Other Skills</h3>
+                    <ul class="text-gray-600 space-y-2 list-disc list-inside">
+                        <li>Content Writing</li>
+                        <li>Communication</li>
+                        <li>Team Collaboration</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="py-20 bg-white rounded-2xl shadow-lg p-10 mb-20">
+            <h2 class="text-4xl font-bold text-center mb-12">Achievements & Certifications</h2>
+            <div class="max-w-4xl mx-auto space-y-10">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-indigo-700">AdZap Competition Wins</h3>
+                    <p class="text-gray-600 mb-4">Role: Team Leader, Creative Strategist for product marketing presentations.</p>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="bg-gray-100 p-6 rounded-lg text-center">
+                            <i data-lucide="trophy" class="mx-auto text-yellow-500 w-10 h-10 mb-2"></i>
+                            <p class="font-semibold">Winner (1st Place)</p>
+                            <p class="text-sm text-gray-500">KLN College of Engineering</p>
+                        </div>
+                        <div class="bg-gray-100 p-6 rounded-lg text-center">
+                            <i data-lucide="trophy" class="mx-auto text-yellow-500 w-10 h-10 mb-2"></i>
+                            <p class="font-semibold">Winner (1st Place)</p>
+                            <p class="text-sm text-gray-500">PSG College of Technology</p>
+                        </div>
+                        <div class="bg-gray-100 p-6 rounded-lg text-center">
+                            <i data-lucide="trophy" class="mx-auto text-yellow-500 w-10 h-10 mb-2"></i>
+                            <p class="font-semibold">Winner (1st Place)</p>
+                            <p class="text-sm text-gray-500">Rathinam Group of Institutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-indigo-700">Certifications</h3>
+                     <div class="bg-gray-100 p-6 rounded-lg flex items-center space-x-4">
+                        <i data-lucide="award" class="text-green-500 w-10 h-10"></i>
+                        <div>
+                            <p class="font-semibold">SEO Essentials with Semrush</p>
+                            <p class="text-sm text-gray-500">Semrush Academy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12">Contact Me</h2>
+            <div class="max-w-lg mx-auto bg-white p-10 rounded-2xl shadow-lg">
+                <div class="flex flex-col space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <i data-lucide="mail" class="text-indigo-600"></i>
+                        <a href="mailto:saravanansiva5310@gmail.com" class="text-gray-600 hover:text-indigo-600">saravanansiva5310@gmail.com</a>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <i data-lucide="phone" class="text-indigo-600"></i>
+                        <a href="tel:+918778237731" class="text-gray-600 hover:text-indigo-600">+91-8778237731</a>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <i data-lucide="map-pin" class="text-indigo-600"></i>
+                        <p class="text-gray-600">Madurai, Tamil Nadu, India</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-20">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2024 Siva Saravanan N. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.getElementsByTagName('a');
+        for (let link of mobileMenuLinks) {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        }
+    </script>
+
+</body>
+</html>
